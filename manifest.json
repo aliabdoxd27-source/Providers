@@ -1,0 +1,48 @@
+{
+  "app_name": "Kuroi",
+  "version": "1.0.0",
+  "update_url": "https://raw.githubusercontent.com/aliabdoxd27-source/Kuroi/main/app-release.apk",
+  "providers": {
+    "anime": [
+      {
+        "id": "gogo",
+        "name": "GogoAnime",
+        "api_url": "https://api.consumet.org/anime/gogoanime/",
+        "status": "online",
+        "priority": 1
+      },
+      {
+        "id": "zoro",
+        "name": "Zoro/Aniwatch",
+        "api_url": "https://api.consumet.org/anime/zoro/",
+        "status": "online",
+        "priority": 2
+      }
+    ],
+    "manga": [
+      {
+        "id": "mangadex",
+        "name": "MangaDex",
+        "api_url": "https://api.consumet.org/manga/mangadex/",
+        "status": "online"
+      }
+    ]
+  },
+  "default_settings": {
+    "player": {
+      "internal": true,
+      "decoder": "hardware",
+      "gpu_acceleration": true,
+      "buffer_ms": 5000
+    },
+    "ui": {
+      "theme": "material_you",
+      "amoled_black": true,
+      "bottom_tabs": ["Anime", "Manga", "Search", "Settings"]
+    },
+    "security": {
+      "incognito_default": false,
+      "biometric_lock": false
+    }
+  }
+}
